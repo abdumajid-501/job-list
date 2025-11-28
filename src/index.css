@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* colors */
+  --color-primary: #5ca5a5;
+  --color-primary-10: rgba(92, 165, 165, 0.1);
+  --color-light: #effafa;
+  --color-white: #fff;
+  --color-secondary: #2b3939;
+  --color-gray: #7c8f8f;
+
+  /* font */
+
+  --default-font-family: 'League Spartan Variable', 'Arial', sans-serif;
+
+  /* shadow */
+  --shadow-card: 0 15px 20px -5px #0d718226;
+}
+
+
+@layer base {
+  body {
+    @apply bg-light text-base font-medium
+  }
+}
+
+
+@layer utilities {
+  .container {
+    @apply w-full max-w-[1142px] mx-auto px-4
+  }
+}
