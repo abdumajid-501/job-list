@@ -1,5 +1,5 @@
 import JobsList from "./components/JobsList"
-import Navbar from "./components/navbar"
+import Navbar from "./components/Navbar"
 import useFetch from "./hooks/useFetch";
 import Loading from "./components/Loading";
 import FilterSection from "./components/FilterSection";
